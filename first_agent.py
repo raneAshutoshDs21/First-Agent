@@ -3,7 +3,7 @@ from langchain_groq import ChatGroq
 from langchain.agents import create_agent
 from langchain_core.tools import tool
 
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = "Your Api Key Here"
 
 @tool
 def add_numbers(a: float, b: float) -> float:
