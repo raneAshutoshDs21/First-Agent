@@ -8,7 +8,7 @@ This isn't a massive project — it's deliberately simple, so you can see exactl
  
 ## 📺 Watch the Video
  
-[▶️ Watch on YouTube](your-video-link-here)
+[▶️ Watch on YouTube] https://youtu.be/k97AjkLVceQ
  
 ## What You'll Learn
  
